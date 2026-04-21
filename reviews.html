@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reviews | Green Corp Solutions — Sydney Cleaning</title>
+  <meta name="description" content="Read what Sydney clients say about Green Corp Solutions. 5-star commercial, residential and construction cleaning reviews." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital@0;1&family=Barlow+Condensed:wght@700;800&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = { theme: { extend: { colors: {
+      primary:'#2E7D32','primary-dark':'#1B5E20',gold:'#C9A227','grey-light':'#F5F5F5','near-black':'#212121','grey-mid':'#757575'
+    }}}}
+  </script>
+  <style>
+    body{font-family:'DM Sans',sans-serif;color:#212121}
+    .btn-primary{display:inline-flex;align-items:center;justify-content:center;background:#2E7D32;color:white;border-radius:8px;font-weight:600;transition:background .2s,transform .15s}
+    .btn-primary:hover{background:#1B5E20;transform:translateY(-2px)}
+    .btn-primary:focus-visible{outline:3px solid #C9A227;outline-offset:3px}
+    .btn-primary:active{transform:scale(0.97)}
+    .btn-outline{display:inline-flex;align-items:center;justify-content:center;border:2px solid #2E7D32;color:#2E7D32;border-radius:8px;font-weight:600;background:transparent;transition:background .2s,color .2s,transform .15s}
+    .btn-outline:hover{background:#2E7D32;color:white;transform:translateY(-2px)}
+    .btn-outline:focus-visible{outline:3px solid #C9A227;outline-offset:3px}
+    .btn-outline:active{transform:scale(0.97)}
+    .review-card{transition:transform .3s cubic-bezier(.22,1,.36,1),box-shadow .3s cubic-bezier(.22,1,.36,1)}
+    .review-card:hover{transform:translateY(-4px);box-shadow:0 12px 36px rgba(46,125,50,0.14)}
+    #mobile-menu{max-height:0;overflow:hidden;opacity:0;transition:max-height .35s cubic-bezier(.22,1,.36,1),opacity .3s}
+    #mobile-menu.open{max-height:480px;opacity:1}
+  </style>
+</head>
+<body class="bg-white overflow-x-hidden">
+
+<!-- ══ NAV ══ -->
+<header class="sticky top-0 z-50 bg-white" style="box-shadow:0 2px 20px rgba(46,125,50,0.12)">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 flex items-center justify-between h-16">
+    <a href="index.html" class="flex items-center gap-2 select-none">
+      <img src="brand_assets/logo.png" alt="Green Corp Solutions" class="h-10 w-auto rounded" />
+      <div class="hidden sm:flex flex-col leading-none">
+        <span style="font-family:'Barlow Condensed',sans-serif;font-size:1.05rem;font-weight:800;letter-spacing:.04em;color:#212121;text-transform:uppercase;line-height:1.1">Green Corp</span>
+        <span style="font-family:'Barlow Condensed',sans-serif;font-size:0.65rem;letter-spacing:.18em;color:#C9A227;text-transform:uppercase;line-height:1">Solutions</span>
+      </div>
+    </a>
+    <nav class="hidden md:flex items-center gap-7 text-[14.5px] font-medium text-near-black">
+      <a href="index.html"    class="hover:text-primary transition-colors">Home</a>
+      <a href="services.html" class="hover:text-primary transition-colors">Services</a>
+      <a href="pricing.html"  class="hover:text-primary transition-colors">Pricing</a>
+      <a href="reviews.html"  style="color:#2E7D32;border-bottom:2px solid #2E7D32;padding-bottom:2px">Reviews</a>
+      <a href="faq.html"      class="hover:text-primary transition-colors">FAQ</a>
+      <a href="contact.html"  class="hover:text-primary transition-colors">Contact</a>
+    </nav>
+    <div class="flex items-center gap-3">
+      <a href="tel:0449659465" class="btn-primary hidden sm:inline-flex gap-2 px-4 py-2 text-sm">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.67A2 2 0 012 .18h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.09-1.09a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 14.92z"/></svg>
+        0449 659 465
+      </a>
+      <button id="menu-btn" aria-label="Toggle menu" aria-expanded="false" class="md:hidden p-2 rounded-lg hover:bg-grey-light transition-colors">
+        <svg id="ico-open"  class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        <svg id="ico-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M6 18L18 6M6 6l12 12"/></svg>
+      </button>
+    </div>
+  </div>
+  <div id="mobile-menu" class="md:hidden bg-white border-t border-gray-100 px-4">
+    <nav class="flex flex-col py-3 gap-0.5 text-[15px] font-medium">
+      <a href="index.html"    class="py-2.5 hover:text-primary transition-colors">Home</a>
+      <a href="services.html" class="py-2.5 hover:text-primary transition-colors">Services</a>
+      <a href="pricing.html"  class="py-2.5 hover:text-primary transition-colors">Pricing</a>
+      <a href="reviews.html"  class="py-2.5 font-semibold" style="color:#2E7D32">Reviews</a>
+      <a href="faq.html"      class="py-2.5 hover:text-primary transition-colors">FAQ</a>
+      <a href="contact.html"  class="py-2.5 hover:text-primary transition-colors">Contact</a>
+      <a href="tel:0449659465" class="btn-primary w-full text-center py-3 mt-2">Call 0449 659 465</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ══ HERO ══ -->
+<section class="relative py-20 px-4 sm:px-6 overflow-hidden" style="background:#1B5E20">
+  <div class="absolute inset-0 pointer-events-none" style="background:radial-gradient(ellipse at 70% 50%,rgba(46,125,50,0.5),transparent 60%),radial-gradient(ellipse at 15% 80%,rgba(201,162,39,0.1),transparent 50%)"></div>
+  <div class="relative max-w-3xl mx-auto text-center">
+    <p style="font-family:'Playfair Display',serif;font-style:italic;font-size:1.15rem;color:#C9A227;margin-bottom:8px">Don't just take our word for it</p>
+    <h1 style="font-family:'Barlow Condensed',sans-serif;font-size:clamp(2.2rem,5vw,3.4rem);text-transform:uppercase;color:white;letter-spacing:.02em;margin-bottom:14px">What Our Clients Say</h1>
+    <p style="color:rgba(255,255,255,0.8);font-size:15px;line-height:1.75;max-width:500px;margin:0 auto">Real reviews from real Sydney clients — homeowners, business owners and builders who trust Green Corp Solutions.</p>
+  </div>
+  <div style="line-height:0;position:absolute;bottom:-1px;left:0;right:0">
+    <svg viewBox="0 0 1440 50" preserveAspectRatio="none" style="display:block;width:100%;height:50px"><path d="M0,25 C360,50 1080,0 1440,25 L1440,50 L0,50Z" fill="white"/></svg>
+  </div>
+</section>
+
+<!-- ══ OVERALL RATING ══ -->
+<section class="bg-white py-16 px-4 sm:px-6">
+  <div class="max-w-4xl mx-auto">
+    <div class="rounded-3xl p-8 sm:p-12 text-center" style="background:#F5F5F5;border:1px solid #E0E0E0">
+      <p style="font-family:'Playfair Display',serif;font-style:italic;font-size:1.1rem;color:#2E7D32;margin-bottom:12px">Overall Rating</p>
+      <div class="flex items-center justify-center gap-2 mb-4">
+        <span style="font-family:'Barlow Condensed',sans-serif;font-size:4.5rem;font-weight:800;color:#212121;line-height:1">5.0</span>
+        <div class="flex flex-col items-start ml-2">
+          <div style="color:#C9A227;font-size:1.6rem;letter-spacing:.08em">★★★★★</div>
+          <span style="font-size:13px;color:#757575">out of 5 stars</span>
+        </div>
+      </div>
+      <p style="font-size:14px;color:#757575;margin-bottom:20px">Based on 50+ verified Google reviews</p>
+      <div class="flex flex-wrap justify-center gap-3">
+        <div class="flex items-center gap-2 rounded-full px-4 py-2" style="background:white;border:1px solid #E0E0E0">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg>
+          <span style="font-size:13px;font-weight:600;color:#212121">Google Reviews</span>
+        </div>
+        <div class="flex items-center gap-2 rounded-full px-4 py-2" style="background:white;border:1px solid #E0E0E0">
+          <svg class="w-4 h-4" fill="none" stroke="#2E7D32" stroke-width="2" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          <span style="font-size:13px;font-weight:600;color:#212121">100% Satisfaction</span>
+        </div>
+        <div class="flex items-center gap-2 rounded-full px-4 py-2" style="background:white;border:1px solid #E0E0E0">
+          <svg class="w-4 h-4" fill="none" stroke="#C9A227" stroke-width="2" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg>
+          <span style="font-size:13px;font-weight:600;color:#212121">50+ Happy Clients</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ REVIEW GRID ══ -->
+<section class="py-16 px-4 sm:px-6" style="background:#F5F5F5">
+  <div class="max-w-6xl mx-auto">
+    <div class="text-center mb-12">
+      <h2 style="font-family:'Barlow Condensed',sans-serif;font-size:clamp(1.8rem,3.5vw,2.4rem);text-transform:uppercase;letter-spacing:.02em;color:#212121">Recent Reviews</h2>
+      <div style="width:56px;height:4px;background:#2E7D32;border-radius:2px;margin:12px auto 0"></div>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+      <!-- Review 1 -->
+      <div class="review-card bg-white rounded-2xl p-6 border border-gray-100" style="box-shadow:0 4px 20px rgba(46,125,50,0.08)">
+        <div class="flex items-start justify-between mb-4">
+          <div class="flex items-center gap-3">
+            <div class="w-11 h-11 rounded-full flex items-center justify-center text-white font-bold flex-shrink-0" style="background:#2E7D32;font-family:'Barlow Condensed',sans-serif;font-size:1.1rem">S</div>
+            <div>
+              <p style="font-weight:600;color:#212121;font-size:14px">Sarah M.</p>
+              <p style="color:#757575;font-size:12px">Surry Hills · Commercial</p>
+            </div>
+          </div>
+          <div style="color:#C9A227;font-size:13px">★★★★★</div>
+        </div>
+        <p style="color:#757575;font-size:14px;line-height:1.75">"Green Corp cleaned our entire office floor and it was absolutely spotless. The team was professional, fast and incredibly thorough. We've booked weekly from now on — couldn't be happier!"</p>
+        <p style="font-size:12px;color:#BDBDBD;margin-top:12px">April 2026 · Google Review</p>
+      </div>
+
+      <!-- Review 2 -->
+      <div class="review-card bg-white rounded-2xl p-6 border border-gray-100" style="box-shadow:0 4px 20px rgba(46,125,50,0.08)">
+        <div class="flex items-start justify-between mb-4">
+          <div class="flex items-center gap-3">
+            <div class="w-11 h-11 rounded-full flex items-center justify-center text-white font-bold flex-shrink-0" style="background:#1B5E20;font-family:'Barlow Condensed',sans-serif;font-size:1.1rem">J</div>
+            <div>
+              <p style="font-weight:600;color:#212121;font-size:14px">James R.</p>
+              <p style="color:#757575;font-size:12px">Parramatta · Construction</p>
+            </div>
+          </div>
+          <div style="color:#C9A227;font-size:13px">★★★★★</div>
+        </div>
+        <p style="color:#757575;font-size:14px;line-height:1.75">"Used Green Corp for our post-construction clean. They removed every trace of dust and debris — the site was ready for handover same day. Absolutely outstanding."</p>
+        <p style="font-size:12px;color:#BDBDBD;margin-top:12px">March 2026 · Google Review</p>
+      </div>
+
+      <!-- Review 3 -->
+      <div class="review-card bg-white rounded-2xl p-6 border border-gray-100" style="box-shadow:0 4px 20px rgba(46,125,50,0.08)">
+        <div class="flex items-start justify-between mb-4">
+          <div class="flex items-center gap-3">
+            <div class="w-11 h-11 rounded-full flex items-center justify-center font-bold flex-shrink-0" style="background:#C9A227;color:#212121;font-family:'Barlow Condensed',sans-serif;font-size:1.1rem">M</div>
+            <div>
+              <p style="font-weight:600;color:#212121;font-size:14px">Michelle T.</p>
+              <p style="color:#757575;font-size:12px">CBD Sydney · Residential</p>
+            </div>
+          </div>
+          <div style="color:#C9A227;font-size:13px">★★★★★</div>
+        </div>
+        <p style="color:#757575;font-size:14px;line-height:1.75">"End-of-lease clean done to perfection. My landlord was amazed and I got my full bond back — every dollar. Highly recommend to anyone moving out!"</p>
+        <p style="font-size:12px;color:#BDBDBD;margin-top:12px">March 2026 · Google Review</p>
+      </div>
+
+      <!-- Review 4 -->
+      <div class="review-card bg-white rounded-2xl p-6 border border-gray-100" style="box-shadow:0 4px 20px rgba(46,125,50,0.08)">
+        <div class="flex items-start justify-between mb-4">
+          <div class="flex items-center gap-3">
+            <div class="w-11 h-11 rounded-full flex items-center justify-center text-white font-bold flex-shrink-0" style="background:#2E7D32;font-family:'Barlow Condensed',sans-serif;font-size:1.1rem">A</div>
+            <div>
+              <p style="font-weight:600;color:#212121;font-size:14px">Anna K.</p>
+              <p style="color:#757575;font-size:12px">Neutral Bay · Residential</p>
+            </div>
+          </div>
+          <div style="color:#C9A227;font-size:13px">★★★★★</div>
+        </div>
+        <p style="color:#757575;font-size:14px;line-height:1.75">"We've tried several cleaning companies over the years — Green Corp is by far the best. Consistent quality every fortnight, very responsive, great people. Won't be going anywhere else."</p>
+        <p style="font-size:12px;color:#BDBDBD;margin-top:12px">February 2026 · Google Review</p>
+      </div>
+
+      <!-- Review 5 -->
+      <div class="review-card bg-white rounded-2xl p-6 border border-gray-100" style="box-shadow:0 4px 20px rgba(46,125,50,0.08)">
+        <div class="flex items-start justify-between mb-4">
+          <div class="flex items-center gap-3">
+            <div class="w-11 h-11 rounded-full flex items-center justify-center text-white font-bold flex-shrink-0" style="background:#1B5E20;font-family:'Barlow Condensed',sans-serif;font-size:1.1rem">D</div>
+            <div>
+              <p style="font-weight:600;color:#212121;font-size:14px">David L.</p>
+              <p style="color:#757575;font-size:12px">Strathfield · Commercial</p>
+            </div>
+          </div>
+          <div style="color:#C9A227;font-size:13px">★★★★★</div>
+        </div>
+        <p style="color:#757575;font-size:14px;line-height:1.75">"Booked a commercial clean for our retail store. Turned up on time, worked quietly around our staff and left the place immaculate. Five stars without hesitation."</p>
+        <p style="font-size:12px;color:#BDBDBD;margin-top:12px">February 2026 · Google Review</p>
+      </div>
+
+      <!-- Review 6 -->
+      <div class="review-card bg-white rounded-2xl p-6 border border-gray-100" style="box-shadow:0 4px 20px rgba(46,125,50,0.08)">
+        <div class="flex items-start justify-between mb-4">
+          <div class="flex items-center gap-3">
+            <div class="w-11 h-11 rounded-full flex items-center justify-center text-white font-bold flex-shrink-0" style="background:#2E7D32;font-family:'Barlow Condensed',sans-serif;font-size:1.1rem">T</div>
+            <div>
+              <p style="font-weight:600;color:#212121;font-size:14px">Tom H.</p>
+              <p style="color:#757575;font-size:12px">Ryde · Residential</p>
+            </div>
+          </div>
+          <div style="color:#C9A227;font-size:13px">★★★★★</div>
+        </div>
+        <p style="color:#757575;font-size:14px;line-height:1.75">"Really impressive. Came in for a deep clean before we listed our home — the feedback from the first open home was incredible. Our agent even asked who we used!"</p>
+        <p style="font-size:12px;color:#BDBDBD;margin-top:12px">January 2026 · Google Review</p>
+      </div>
+
+      <!-- Review 7 -->
+      <div class="review-card bg-white rounded-2xl p-6 border border-gray-100" style="box-shadow:0 4px 20px rgba(46,125,50,0.08)">
+        <div class="flex items-start justify-between mb-4">
+          <div class="flex items-center gap-3">
+            <div class="w-11 h-11 rounded-full flex items-center justify-center font-bold flex-shrink-0" style="background:#C9A227;color:#212121;font-family:'Barlow Condensed',sans-serif;font-size:1.1rem">L</div>
+            <div>
+              <p style="font-weight:600;color:#212121;font-size:14px">Lisa P.</p>
+              <p style="color:#757575;font-size:12px">Castle Hill · Construction</p>
+            </div>
+          </div>
+          <div style="color:#C9A227;font-size:13px">★★★★★</div>
+        </div>
+        <p style="color:#757575;font-size:14px;line-height:1.75">"The construction clean on our new build was exceptional. Every surface was dust-free, windows spotless — and they handled it all in one day. Absolutely worth every cent."</p>
+        <p style="font-size:12px;color:#BDBDBD;margin-top:12px">January 2026 · Google Review</p>
+      </div>
+
+      <!-- Review 8 -->
+      <div class="review-card bg-white rounded-2xl p-6 border border-gray-100" style="box-shadow:0 4px 20px rgba(46,125,50,0.08)">
+        <div class="flex items-start justify-between mb-4">
+          <div class="flex items-center gap-3">
+            <div class="w-11 h-11 rounded-full flex items-center justify-center text-white font-bold flex-shrink-0" style="background:#1B5E20;font-family:'Barlow Condensed',sans-serif;font-size:1.1rem">R</div>
+            <div>
+              <p style="font-weight:600;color:#212121;font-size:14px">Rachel B.</p>
+              <p style="color:#757575;font-size:12px">Penrith · Residential</p>
+            </div>
+          </div>
+          <div style="color:#C9A227;font-size:13px">★★★★★</div>
+        </div>
+        <p style="color:#757575;font-size:14px;line-height:1.75">"Three kids, one very messy house. Green Corp made it look like a show home in two hours. I've already recommended them to everyone I know. Outstanding service."</p>
+        <p style="font-size:12px;color:#BDBDBD;margin-top:12px">December 2025 · Google Review</p>
+      </div>
+
+      <!-- Review 9 -->
+      <div class="review-card bg-white rounded-2xl p-6 border border-gray-100" style="box-shadow:0 4px 20px rgba(46,125,50,0.08)">
+        <div class="flex items-start justify-between mb-4">
+          <div class="flex items-center gap-3">
+            <div class="w-11 h-11 rounded-full flex items-center justify-center text-white font-bold flex-shrink-0" style="background:#2E7D32;font-family:'Barlow Condensed',sans-serif;font-size:1.1rem">C</div>
+            <div>
+              <p style="font-weight:600;color:#212121;font-size:14px">Chris V.</p>
+              <p style="color:#757575;font-size:12px">North Sydney · Commercial</p>
+            </div>
+          </div>
+          <div style="color:#C9A227;font-size:13px">★★★★★</div>
+        </div>
+        <p style="color:#757575;font-size:14px;line-height:1.75">"Punctual, thorough, friendly and affordable. Green Corp has been cleaning our office for six months and has never missed a beat. Genuinely the best we've had."</p>
+        <p style="font-size:12px;color:#BDBDBD;margin-top:12px">December 2025 · Google Review</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══ LEAVE A REVIEW CTA ══ -->
+<section class="relative py-20 px-4 sm:px-6 overflow-hidden" style="background:#2E7D32">
+  <div class="absolute inset-0 pointer-events-none" style="background:radial-gradient(ellipse at 20% 50%,rgba(27,94,32,0.6),transparent 55%),radial-gradient(ellipse at 80% 30%,rgba(201,162,39,0.15),transparent 50%)"></div>
+  <div class="relative max-w-3xl mx-auto text-center">
+    <p style="font-family:'Playfair Display',serif;font-style:italic;font-size:1.1rem;color:#C9A227;margin-bottom:8px">Had a great experience?</p>
+    <h2 style="font-family:'Barlow Condensed',sans-serif;font-size:clamp(1.8rem,4vw,2.8rem);text-transform:uppercase;color:white;letter-spacing:.02em;margin-bottom:14px">We'd Love to Hear From You</h2>
+    <p style="color:rgba(255,255,255,0.8);font-size:15px;line-height:1.7;max-width:460px;margin:0 auto 28px">Your review helps other Sydney clients find a cleaning team they can trust.</p>
+    <div class="flex flex-wrap justify-center gap-4">
+      <a href="tel:0449659465" class="btn-primary gap-2 px-8 py-3.5 text-base" style="background:#C9A227;color:#212121">Call 0449 659 465</a>
+      <a href="contact.html" class="btn-outline px-8 py-3.5 text-base" style="border-color:white;color:white">Book a Clean</a>
+    </div>
+  </div>
+</section>
+
+<!-- ══ FOOTER ══ -->
+<footer style="background:#1B5E20">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 py-16">
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10">
+      <div><a href="index.html" class="flex items-center gap-2 mb-4"><img src="brand_assets/logo.png" alt="Green Corp Solutions" class="h-12 w-auto rounded" /></a><p style="color:rgba(255,255,255,0.7);font-size:14px;line-height:1.75;max-width:220px">Professional cleaning services across Sydney. Commercial, residential and construction cleans done right.</p></div>
+      <div>
+        <h4 style="font-family:'Barlow Condensed',sans-serif;font-size:1rem;text-transform:uppercase;letter-spacing:.08em;color:white;margin-bottom:16px">Services</h4>
+        <ul class="space-y-2.5"><li><a href="services.html" style="color:rgba(255,255,255,0.7);font-size:14px" class="hover:text-white transition-colors">Commercial Cleaning</a></li><li><a href="services.html" style="color:rgba(255,255,255,0.7);font-size:14px" class="hover:text-white transition-colors">Residential Cleaning</a></li><li><a href="services.html" style="color:rgba(255,255,255,0.7);font-size:14px" class="hover:text-white transition-colors">Construction Cleaning</a></li><li><a href="services.html" style="color:rgba(255,255,255,0.7);font-size:14px" class="hover:text-white transition-colors">Deep Cleaning</a></li></ul>
+      </div>
+      <div>
+        <h4 style="font-family:'Barlow Condensed',sans-serif;font-size:1rem;text-transform:uppercase;letter-spacing:.08em;color:white;margin-bottom:16px">Company</h4>
+        <ul class="space-y-2.5"><li><a href="index.html" style="color:rgba(255,255,255,0.7);font-size:14px" class="hover:text-white transition-colors">Home</a></li><li><a href="pricing.html" style="color:rgba(255,255,255,0.7);font-size:14px" class="hover:text-white transition-colors">Pricing</a></li><li><a href="reviews.html" style="color:rgba(255,255,255,0.7);font-size:14px" class="hover:text-white transition-colors">Reviews</a></li><li><a href="faq.html" style="color:rgba(255,255,255,0.7);font-size:14px" class="hover:text-white transition-colors">FAQ</a></li><li><a href="contact.html" style="color:rgba(255,255,255,0.7);font-size:14px" class="hover:text-white transition-colors">Contact Us</a></li></ul>
+      </div>
+      <div>
+        <h4 style="font-family:'Barlow Condensed',sans-serif;font-size:1rem;text-transform:uppercase;letter-spacing:.08em;color:white;margin-bottom:16px">Contact</h4>
+        <ul class="space-y-3">
+          <li class="flex items-start gap-2.5"><svg class="w-4 h-4 mt-0.5 flex-shrink-0" fill="none" stroke="#C9A227" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.67A2 2 0 012 .18h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.09-1.09a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 14.92z"/></svg><a href="tel:0449659465" style="color:rgba(255,255,255,0.85);font-size:14px" class="hover:text-white transition-colors">0449 659 465</a></li>
+          <li class="flex items-start gap-2.5"><svg class="w-4 h-4 mt-0.5 flex-shrink-0" fill="none" stroke="#C9A227" stroke-width="2" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg><a href="mailto:jadenyi2005@gmail.com" style="color:rgba(255,255,255,0.85);font-size:14px" class="hover:text-white transition-colors">jadenyi2005@gmail.com</a></li>
+          <li class="flex items-start gap-2.5"><svg class="w-4 h-4 mt-0.5 flex-shrink-0" fill="none" stroke="#C9A227" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg><span style="color:rgba(255,255,255,0.85);font-size:14px">Sydney, NSW, Australia</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="mt-12 pt-8 border-t flex flex-col sm:flex-row items-center justify-between gap-4" style="border-color:rgba(255,255,255,0.15)">
+      <p style="color:rgba(255,255,255,0.5);font-size:13px">© 2026 Green Corp Solutions. All rights reserved.</p>
+      <p style="color:rgba(255,255,255,0.5);font-size:13px">Professional Cleaning Services · Sydney, NSW</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const btn = document.getElementById('menu-btn');
+  const menu = document.getElementById('mobile-menu');
+  const icoOpen = document.getElementById('ico-open');
+  const icoClose = document.getElementById('ico-close');
+  btn.addEventListener('click', () => {
+    const isOpen = menu.classList.toggle('open');
+    btn.setAttribute('aria-expanded', isOpen);
+    icoOpen.classList.toggle('hidden', isOpen);
+    icoClose.classList.toggle('hidden', !isOpen);
+  });
+</script>
+</body>
+</html>

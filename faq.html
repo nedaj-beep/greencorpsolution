@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FAQ | Green Corp Solutions — Sydney Cleaning</title>
+  <meta name="description" content="Frequently asked questions about Green Corp Solutions cleaning services in Sydney. Pricing, booking, guarantees and more." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital@0;1&family=Barlow+Condensed:wght@700;800&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = { theme: { extend: { colors: {
+      primary:'#2E7D32','primary-dark':'#1B5E20',gold:'#C9A227','grey-light':'#F5F5F5','near-black':'#212121','grey-mid':'#757575'
+    }}}}
+  </script>
+  <style>
+    body{font-family:'DM Sans',sans-serif;color:#212121}
+    .btn-primary{display:inline-flex;align-items:center;justify-content:center;background:#2E7D32;color:white;border-radius:8px;font-weight:600;transition:background .2s,transform .15s}
+    .btn-primary:hover{background:#1B5E20;transform:translateY(-2px)}
+    .btn-primary:focus-visible{outline:3px solid #C9A227;outline-offset:3px}
+    .btn-primary:active{transform:scale(0.97)}
+    .btn-outline{display:inline-flex;align-items:center;justify-content:center;border:2px solid #2E7D32;color:#2E7D32;border-radius:8px;font-weight:600;background:transparent;transition:background .2s,color .2s,transform .15s}
+    .btn-outline:hover{background:#2E7D32;color:white;transform:translateY(-2px)}
+    .btn-outline:focus-visible{outline:3px solid #C9A227;outline-offset:3px}
+    .btn-outline:active{transform:scale(0.97)}
+
+    /* Accordion */
+    .faq-item { border-bottom: 1px solid #E0E0E0; }
+    .faq-btn { width:100%;text-align:left;background:none;border:none;cursor:pointer;padding:20px 0;display:flex;align-items:center;justify-content:space-between;gap:16px; }
+    .faq-btn:focus-visible { outline:2px solid #2E7D32;outline-offset:2px;border-radius:4px; }
+    .faq-icon { width:28px;height:28px;border-radius:50%;background:#F1F8E9;border:2px solid #2E7D32;flex-shrink:0;display:flex;align-items:center;justify-content:center;transition:background .2s,transform .3s; }
+    .faq-item.open .faq-icon { background:#2E7D32;transform:rotate(45deg); }
+    .faq-item.open .faq-icon path { stroke:white; }
+    .faq-body { max-height:0;overflow:hidden;transition:max-height .35s cubic-bezier(.22,1,.36,1); }
+    .faq-item.open .faq-body { max-height:300px; }
+
+    #mobile-menu{max-height:0;overflow:hidden;opacity:0;transition:max-height .35s cubic-bezier(.22,1,.36,1),opacity .3s}
+    #mobile-menu.open{max-height:480px;opacity:1}
+  </style>
+</head>
+<body class="bg-white overflow-x-hidden">
+
+<!-- ══ NAV ══ -->
+<header class="sticky top-0 z-50 bg-white" style="box-shadow:0 2px 20px rgba(46,125,50,0.12)">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 flex items-center justify-between h-16">
+    <a href="index.html" class="flex items-center gap-2 select-none">
+      <img src="brand_assets/logo.png" alt="Green Corp Solutions" class="h-10 w-auto rounded" />
+      <div class="hidden sm:flex flex-col leading-none">
+        <span style="font-family:'Barlow Condensed',sans-serif;font-size:1.05rem;font-weight:800;letter-spacing:.04em;color:#212121;text-transform:uppercase;line-height:1.1">Green Corp</span>
+        <span style="font-family:'Barlow Condensed',sans-serif;font-size:0.65rem;letter-spacing:.18em;color:#C9A227;text-transform:uppercase;line-height:1">Solutions</span>
+      </div>
+    </a>
+    <nav class="hidden md:flex items-center gap-7 text-[14.5px] font-medium text-near-black">
+      <a href="index.html"    class="hover:text-primary transition-colors">Home</a>
+      <a href="services.html" class="hover:text-primary transition-colors">Services</a>
+      <a href="pricing.html"  class="hover:text-primary transition-colors">Pricing</a>
+      <a href="reviews.html"  class="hover:text-primary transition-colors">Reviews</a>
+      <a href="faq.html"      style="color:#2E7D32;border-bottom:2px solid #2E7D32;padding-bottom:2px">FAQ</a>
+      <a href="contact.html"  class="hover:text-primary transition-colors">Contact</a>
+    </nav>
+    <div class="flex items-center gap-3">
+      <a href="tel:0449659465" class="btn-primary hidden sm:inline-flex gap-2 px-4 py-2 text-sm">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.67A2 2 0 012 .18h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.09-1.09a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 14.92z"/></svg>
+        0449 659 465
+      </a>
+      <button id="menu-btn" aria-label="Toggle menu" aria-expanded="false" class="md:hidden p-2 rounded-lg hover:bg-grey-light transition-colors">
+        <svg id="ico-open"  class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        <svg id="ico-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M6 18L18 6M6 6l12 12"/></svg>
+      </button>
+    </div>
+  </div>
+  <div id="mobile-menu" class="md:hidden bg-white border-t border-gray-100 px-4">
+    <nav class="flex flex-col py-3 gap-0.5 text-[15px] font-medium">
+      <a href="index.html"    class="py-2.5 hover:text-primary transition-colors">Home</a>
+      <a href="services.html" class="py-2.5 hover:text-primary transition-colors">Services</a>
+      <a href="pricing.html"  class="py-2.5 hover:text-primary transition-colors">Pricing</a>
+      <a href="reviews.html"  class="py-2.5 hover:text-primary transition-colors">Reviews</a>
+      <a href="faq.html"      class="py-2.5 font-semibold" style="color:#2E7D32">FAQ</a>
+      <a href="contact.html"  class="py-2.5 hover:text-primary transition-colors">Contact</a>
+      <a href="tel:0449659465" class="btn-primary w-full text-center py-3 mt-2">Call 0449 659 465</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ══ HERO ══ -->
+<section class="relative py-20 px-4 sm:px-6 overflow-hidden" style="background:#1B5E20">
+  <div class="absolute inset-0 pointer-events-none" style="background:radial-gradient(ellipse at 70% 50%,rgba(46,125,50,0.5),transparent 60%),radial-gradient(ellipse at 15% 80%,rgba(201,162,39,0.1),transparent 50%)"></div>
+  <div class="relative max-w-3xl mx-auto text-center">
+    <p style="font-family:'Playfair Display',serif;font-style:italic;font-size:1.15rem;color:#C9A227;margin-bottom:8px">Got questions?</p>
+    <h1 style="font-family:'Barlow Condensed',sans-serif;font-size:clamp(2.2rem,5vw,3.4rem);text-transform:uppercase;color:white;letter-spacing:.02em;margin-bottom:14px">Frequently Asked Questions</h1>
+    <p style="color:rgba(255,255,255,0.8);font-size:15px;line-height:1.75;max-width:500px;margin:0 auto">Everything you need to know about booking, pricing and what to expect from Green Corp Solutions.</p>
+  </div>
+  <div style="line-height:0;position:absolute;bottom:-1px;left:0;right:0">
+    <svg viewBox="0 0 1440 50" preserveAspectRatio="none" style="display:block;width:100%;height:50px"><path d="M0,25 C360,50 1080,0 1440,25 L1440,50 L0,50Z" fill="white"/></svg>
+  </div>
+</section>
+
+<!-- ══ FAQ ACCORDION ══ -->
+<section class="bg-white py-20 px-4 sm:px-6">
+  <div class="max-w-3xl mx-auto">
+
+    <div id="faq-list">
+
+      <!-- Q1 -->
+      <div class="faq-item">
+        <button class="faq-btn" aria-expanded="false">
+          <span style="font-family:'Barlow Condensed',sans-serif;font-size:1.1rem;text-transform:uppercase;letter-spacing:.03em;color:#212121;font-weight:700">What areas of Sydney do you service?</span>
+          <div class="faq-icon">
+            <svg class="w-4 h-4" fill="none" stroke="#2E7D32" stroke-width="2.5" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>
+          </div>
+        </button>
+        <div class="faq-body">
+          <p style="font-size:14px;color:#757575;line-height:1.8;padding-bottom:20px">Green Corp Solutions services all major suburbs across Greater Sydney including the CBD, Inner West, North Shore, Western Sydney, Eastern Suburbs and more. Call us to confirm availability in your area.</p>
+        </div>
+      </div>
+
+      <!-- Q2 -->
+      <div class="faq-item">
+        <button class="faq-btn" aria-expanded="false">
+          <span style="font-family:'Barlow Condensed',sans-serif;font-size:1.1rem;text-transform:uppercase;letter-spacing:.03em;color:#212121;font-weight:700">How do I get a quote?</span>
+          <div class="faq-icon">
+            <svg class="w-4 h-4" fill="none" stroke="#2E7D32" stroke-width="2.5" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>
+          </div>
+        </button>
+        <div class="faq-body">
+          <p style="font-size:14px;color:#757575;line-height:1.8;padding-bottom:20px">Simply call us on 0449 659 465 or fill in our online contact form. We'll ask a few quick questions about your property and requirements, then provide a fast, obligation-free quote — often within the hour.</p>
+        </div>
+      </div>
+
+      <!-- Q3 -->
+      <div class="faq-item">
+        <button class="faq-btn" aria-expanded="false">
+          <span style="font-family:'Barlow Condensed',sans-serif;font-size:1.1rem;text-transform:uppercase;letter-spacing:.03em;color:#212121;font-weight:700">Do you bring your own cleaning supplies and equipment?</span>
+          <div class="faq-icon">
+            <svg class="w-4 h-4" fill="none" stroke="#2E7D32" stroke-width="2.5" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>
+          </div>
+        </button>
+        <div class="faq-body">
+          <p style="font-size:14px;color:#757575;line-height:1.8;padding-bottom:20px">Yes — our teams arrive fully equipped with all professional-grade cleaning products and equipment. You don't need to provide anything. If you prefer eco-friendly products, just let us know when booking and we'll accommodate.</p>
+        </div>
+      </div>
+
+      <!-- Q4 -->
+      <div class="faq-item">
+        <button class="faq-btn" aria-expanded="false">
+          <span style="font-family:'Barlow Condensed',sans-serif;font-size:1.1rem;text-transform:uppercase;letter-spacing:.03em;color:#212121;font-weight:700">Are your cleaners insured and background-checked?</span>
+          <div class="faq-icon">
+            <svg class="w-4 h-4" fill="none" stroke="#2E7D32" stroke-width="2.5" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>
+          </div>
+        </button>
+        <div class="faq-body">
+          <p style="font-size:14px;color:#757575;line-height:1.8;padding-bottom:20px">Absolutely. Every Green Corp Solutions team member is fully insured with public liability insurance and has undergone a thorough background check. Your property and peace of mind are always our priority.</p>
+        </div>
+      </div>
+
+      <!-- Q5 -->
+      <div class="faq-item">
+        <button class="faq-btn" aria-expanded="false">
+          <span style="font-family:'Barlow Condensed',sans-serif;font-size:1.1rem;text-transform:uppercase;letter-spacing:.03em;color:#212121;font-weight:700">What is your satisfaction guarantee?</span>
+          <div class="faq-icon">
+            <svg class="w-4 h-4" fill="none" stroke="#2E7D32" stroke-width="2.5" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>
+          </div>
+        </button>
+        <div class="faq-body">
+          <p style="font-size:14px;color:#757575;line-height:1.8;padding-bottom:20px">We stand behind every clean we do. If you're not completely satisfied with any area of the clean, contact us within 24 hours and we'll return to re-clean it at absolutely no charge. No questions asked.</p>
+        </div>
+      </div>
+
+      <!-- Q6 -->
+      <div class="faq-item">
+        <button class="faq-btn" aria-expanded="false">
+          <span style="font-family:'Barlow Condensed',sans-serif;font-size:1.1rem;text-transform:uppercase;letter-spacing:.03em;color:#212121;font-weight:700">Do I need to be home during the clean?</span>
+          <div class="faq-icon">
+            <svg class="w-4 h-4" fill="none" stroke="#2E7D32" stroke-width="2.5" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>
+          </div>
+        </button>
+        <div class="faq-body">
+          <p style="font-size:14px;color:#757575;line-height:1.8;padding-bottom:20px">Not at all. Many clients provide us with a key or access code and go about their day. Our team is fully trusted and insured, so you can leave with complete confidence and return to a spotless space.</p>
+        </div>
+      </div>
+
+      <!-- Q7 -->
+      <div class="faq-item">
+        <button class="faq-btn" aria-expanded="false">
+          <span style="font-family:'Barlow Condensed',sans-serif;font-size:1.1rem;text-transform:uppercase;letter-spacing:.03em;color:#212121;font-weight:700">How far in advance do I need to book?</span>
+          <div class="faq-icon">
+            <svg class="w-4 h-4" fill="none" stroke="#2E7D32" stroke-width="2.5" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>
+          </div>
+        </button>
+        <div class="faq-body">
+          <p style="font-size:14px;color:#757575;line-height:1.8;padding-bottom:20px">We recommend booking 48–72 hours in advance to secure your preferred time slot. For urgent or same-day bookings we'll always try to accommodate — give us a call and we'll do our best.</p>
+        </div>
+      </div>
+
+      <!-- Q8 -->
+      <div class="faq-item">
+        <button class="faq-btn" aria-expanded="false">
+          <span style="font-family:'Barlow Condensed',sans-serif;font-size:1.1rem;text-transform:uppercase;letter-spacing:.03em;color:#212121;font-weight:700">Do you offer regular scheduled cleans?</span>
+          <div class="faq-icon">
+            <svg class="w-4 h-4" fill="none" stroke="#2E7D32" stroke-width="2.5" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>
+          </div>
+        </button>
+        <div class="faq-body">
+          <p style="font-size:14px;color:#757575;line-height:1.8;padding-bottom:20px">Yes — we offer weekly, fortnightly and monthly scheduled cleans for both residential and commercial clients. Regular clients receive priority scheduling and consistent team assignments wherever possible.</p>
+        </div>
+      </div>
+
+      <!-- Q9 -->
+      <div class="faq-item">
+        <button class="faq-btn" aria-expanded="false">
+          <span style="font-family:'Barlow Condensed',sans-serif;font-size:1.1rem;text-transform:uppercase;letter-spacing:.03em;color:#212121;font-weight:700">What types of construction cleans do you offer?</span>
+          <div class="faq-icon">
+            <svg class="w-4 h-4" fill="none" stroke="#2E7D32" stroke-width="2.5" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>
+          </div>
+        </button>
+        <div class="faq-body">
+          <p style="font-size:14px;color:#757575;line-height:1.8;padding-bottom:20px">We offer post-construction cleans, builder's cleans, renovation cleans and staged site cleans during the build process. Our teams use HEPA-grade vacuums and site-safe products, and we're experienced working alongside active construction crews.</p>
+        </div>
+      </div>
+
+      <!-- Q10 -->
+      <div class="faq-item" style="border-bottom:none">
+        <button class="faq-btn" aria-expanded="false">
+          <span style="font-family:'Barlow Condensed',sans-serif;font-size:1.1rem;text-transform:uppercase;letter-spacing:.03em;color:#212121;font-weight:700">How do I pay?</span>
+          <div class="faq-icon">
+            <svg class="w-4 h-4" fill="none" stroke="#2E7D32" stroke-width="2.5" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>
+          </div>
+        </button>
+        <div class="faq-body">
+          <p style="font-size:14px;color:#757575;line-height:1.8;padding-bottom:20px">We accept bank transfer and major credit/debit cards. Payment is due on completion for one-off cleans. For recurring clients we offer flexible invoicing. We'll always confirm payment terms before your first booking.</p>
+        </div>
+      </div>
+
+    </div><!-- end faq-list -->
+
+    <!-- Still have questions -->
+    <div class="mt-16 text-center rounded-2xl p-10" style="background:#F5F5F5;border:1px solid #E0E0E0">
+      <p style="font-family:'Playfair Display',serif;font-style:italic;font-size:1.1rem;color:#2E7D32;margin-bottom:8px">Still have questions?</p>
+      <h3 style="font-family:'Barlow Condensed',sans-serif;font-size:1.8rem;text-transform:uppercase;color:#212121;letter-spacing:.02em;margin-bottom:12px">We're Happy to Help</h3>
+      <p style="font-size:14px;color:#757575;margin-bottom:24px;max-width:400px;margin-left:auto;margin-right:auto;line-height:1.75">Call us or send a message — our friendly Sydney team is available Monday to Saturday, 7am–6pm.</p>
+      <div class="flex flex-wrap justify-center gap-4">
+        <a href="tel:0449659465" class="btn-primary gap-2 px-7 py-3 text-sm">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.67A2 2 0 012 .18h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.09-1.09a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 14.92z"/></svg>
+          Call 0449 659 465
+        </a>
+        <a href="contact.html" class="btn-outline px-7 py-3 text-sm">Send a Message</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CTA ══ -->
+<section class="relative py-20 px-4 sm:px-6 overflow-hidden" style="background:#2E7D32">
+  <div class="absolute inset-0 pointer-events-none" style="background:radial-gradient(ellipse at 20% 50%,rgba(27,94,32,0.6),transparent 55%),radial-gradient(ellipse at 80% 30%,rgba(201,162,39,0.15),transparent 50%)"></div>
+  <div class="relative max-w-3xl mx-auto text-center">
+    <p style="font-family:'Playfair Display',serif;font-style:italic;font-size:1.1rem;color:#C9A227;margin-bottom:8px">Ready to book?</p>
+    <h2 style="font-family:'Barlow Condensed',sans-serif;font-size:clamp(1.8rem,4vw,2.8rem);text-transform:uppercase;color:white;letter-spacing:.02em;margin-bottom:14px">Get Your Free Quote Today</h2>
+    <div class="flex flex-wrap justify-center gap-4">
+      <a href="tel:0449659465" class="btn-primary gap-2 px-8 py-3.5 text-base" style="background:#C9A227;color:#212121">Call 0449 659 465</a>
+      <a href="contact.html" class="btn-outline px-8 py-3.5 text-base" style="border-color:white;color:white">Book Online</a>
+    </div>
+  </div>
+</section>
+
+<!-- ══ FOOTER ══ -->
+<footer style="background:#1B5E20">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 py-16">
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10">
+      <div><a href="index.html" class="flex items-center gap-2 mb-4"><img src="brand_assets/logo.png" alt="Green Corp Solutions" class="h-12 w-auto rounded" /></a><p style="color:rgba(255,255,255,0.7);font-size:14px;line-height:1.75;max-width:220px">Professional cleaning services across Sydney. Commercial, residential and construction cleans done right.</p></div>
+      <div>
+        <h4 style="font-family:'Barlow Condensed',sans-serif;font-size:1rem;text-transform:uppercase;letter-spacing:.08em;color:white;margin-bottom:16px">Services</h4>
+        <ul class="space-y-2.5"><li><a href="services.html" style="color:rgba(255,255,255,0.7);font-size:14px" class="hover:text-white transition-colors">Commercial Cleaning</a></li><li><a href="services.html" style="color:rgba(255,255,255,0.7);font-size:14px" class="hover:text-white transition-colors">Residential Cleaning</a></li><li><a href="services.html" style="color:rgba(255,255,255,0.7);font-size:14px" class="hover:text-white transition-colors">Construction Cleaning</a></li><li><a href="services.html" style="color:rgba(255,255,255,0.7);font-size:14px" class="hover:text-white transition-colors">Deep Cleaning</a></li></ul>
+      </div>
+      <div>
+        <h4 style="font-family:'Barlow Condensed',sans-serif;font-size:1rem;text-transform:uppercase;letter-spacing:.08em;color:white;margin-bottom:16px">Company</h4>
+        <ul class="space-y-2.5"><li><a href="index.html" style="color:rgba(255,255,255,0.7);font-size:14px" class="hover:text-white transition-colors">Home</a></li><li><a href="pricing.html" style="color:rgba(255,255,255,0.7);font-size:14px" class="hover:text-white transition-colors">Pricing</a></li><li><a href="reviews.html" style="color:rgba(255,255,255,0.7);font-size:14px" class="hover:text-white transition-colors">Reviews</a></li><li><a href="faq.html" style="color:rgba(255,255,255,0.7);font-size:14px" class="hover:text-white transition-colors">FAQ</a></li><li><a href="contact.html" style="color:rgba(255,255,255,0.7);font-size:14px" class="hover:text-white transition-colors">Contact Us</a></li></ul>
+      </div>
+      <div>
+        <h4 style="font-family:'Barlow Condensed',sans-serif;font-size:1rem;text-transform:uppercase;letter-spacing:.08em;color:white;margin-bottom:16px">Contact</h4>
+        <ul class="space-y-3">
+          <li class="flex items-start gap-2.5"><svg class="w-4 h-4 mt-0.5 flex-shrink-0" fill="none" stroke="#C9A227" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.67A2 2 0 012 .18h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.09-1.09a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 14.92z"/></svg><a href="tel:0449659465" style="color:rgba(255,255,255,0.85);font-size:14px" class="hover:text-white transition-colors">0449 659 465</a></li>
+          <li class="flex items-start gap-2.5"><svg class="w-4 h-4 mt-0.5 flex-shrink-0" fill="none" stroke="#C9A227" stroke-width="2" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg><a href="mailto:jadenyi2005@gmail.com" style="color:rgba(255,255,255,0.85);font-size:14px" class="hover:text-white transition-colors">jadenyi2005@gmail.com</a></li>
+          <li class="flex items-start gap-2.5"><svg class="w-4 h-4 mt-0.5 flex-shrink-0" fill="none" stroke="#C9A227" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg><span style="color:rgba(255,255,255,0.85);font-size:14px">Sydney, NSW, Australia</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="mt-12 pt-8 border-t flex flex-col sm:flex-row items-center justify-between gap-4" style="border-color:rgba(255,255,255,0.15)">
+      <p style="color:rgba(255,255,255,0.5);font-size:13px">© 2026 Green Corp Solutions. All rights reserved.</p>
+      <p style="color:rgba(255,255,255,0.5);font-size:13px">Professional Cleaning Services · Sydney, NSW</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Nav toggle
+  const btn = document.getElementById('menu-btn');
+  const menu = document.getElementById('mobile-menu');
+  const icoOpen = document.getElementById('ico-open');
+  const icoClose = document.getElementById('ico-close');
+  btn.addEventListener('click', () => {
+    const isOpen = menu.classList.toggle('open');
+    btn.setAttribute('aria-expanded', isOpen);
+    icoOpen.classList.toggle('hidden', isOpen);
+    icoClose.classList.toggle('hidden', !isOpen);
+  });
+
+  // FAQ accordion
+  document.querySelectorAll('.faq-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const item = btn.closest('.faq-item');
+      const isOpen = item.classList.contains('open');
+      // Close all
+      document.querySelectorAll('.faq-item').forEach(el => {
+        el.classList.remove('open');
+        el.querySelector('.faq-btn').setAttribute('aria-expanded', 'false');
+      });
+      // Toggle clicked
+      if (!isOpen) {
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded', 'true');
+      }
+    });
+  });
+</script>
+</body>
+</html>

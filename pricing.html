@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pricing | Green Corp Solutions — Sydney Cleaning</title>
+  <meta name="description" content="Transparent, affordable cleaning pricing for commercial, residential and construction cleans across Sydney. No hidden fees." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital@0;1&family=Barlow+Condensed:wght@700;800&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = { theme: { extend: { colors: {
+      primary:'#2E7D32','primary-dark':'#1B5E20',gold:'#C9A227','grey-light':'#F5F5F5','near-black':'#212121','grey-mid':'#757575'
+    }}}}
+  </script>
+  <style>
+    body { font-family:'DM Sans',sans-serif;color:#212121; }
+    .btn-primary{display:inline-flex;align-items:center;justify-content:center;background:#2E7D32;color:white;border-radius:8px;font-weight:600;transition:background .2s,transform .15s}
+    .btn-primary:hover{background:#1B5E20;transform:translateY(-2px)}
+    .btn-primary:focus-visible{outline:3px solid #C9A227;outline-offset:3px}
+    .btn-primary:active{transform:scale(0.97)}
+    .btn-outline{display:inline-flex;align-items:center;justify-content:center;border:2px solid #2E7D32;color:#2E7D32;border-radius:8px;font-weight:600;background:transparent;transition:background .2s,color .2s,transform .15s}
+    .btn-outline:hover{background:#2E7D32;color:white;transform:translateY(-2px)}
+    .btn-outline:focus-visible{outline:3px solid #C9A227;outline-offset:3px}
+    .btn-outline:active{transform:scale(0.97)}
+    .btn-gold{display:inline-flex;align-items:center;justify-content:center;background:#C9A227;color:#212121;border-radius:8px;font-weight:700;transition:background .2s,transform .15s}
+    .btn-gold:hover{background:#a8891f;transform:translateY(-2px)}
+    .btn-gold:focus-visible{outline:3px solid #2E7D32;outline-offset:3px}
+    .btn-gold:active{transform:scale(0.97)}
+    .plan-card{transition:transform .3s cubic-bezier(.22,1,.36,1),box-shadow .3s cubic-bezier(.22,1,.36,1)}
+    .plan-card:hover{transform:translateY(-6px)}
+    #mobile-menu{max-height:0;overflow:hidden;opacity:0;transition:max-height .35s cubic-bezier(.22,1,.36,1),opacity .3s}
+    #mobile-menu.open{max-height:480px;opacity:1}
+  </style>
+</head>
+<body class="bg-white overflow-x-hidden">
+
+<!-- ══ NAV ══ -->
+<header class="sticky top-0 z-50 bg-white" style="box-shadow:0 2px 20px rgba(46,125,50,0.12)">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 flex items-center justify-between h-16">
+    <a href="index.html" class="flex items-center gap-2 select-none">
+      <img src="brand_assets/logo.png" alt="Green Corp Solutions" class="h-10 w-auto rounded" />
+      <div class="hidden sm:flex flex-col leading-none">
+        <span style="font-family:'Barlow Condensed',sans-serif;font-size:1.05rem;font-weight:800;letter-spacing:.04em;color:#212121;text-transform:uppercase;line-height:1.1">Green Corp</span>
+        <span style="font-family:'Barlow Condensed',sans-serif;font-size:0.65rem;letter-spacing:.18em;color:#C9A227;text-transform:uppercase;line-height:1">Solutions</span>
+      </div>
+    </a>
+    <nav class="hidden md:flex items-center gap-7 text-[14.5px] font-medium text-near-black">
+      <a href="index.html"    class="hover:text-primary transition-colors">Home</a>
+      <a href="services.html" class="hover:text-primary transition-colors">Services</a>
+      <a href="pricing.html"  style="color:#2E7D32;border-bottom:2px solid #2E7D32;padding-bottom:2px">Pricing</a>
+      <a href="reviews.html"  class="hover:text-primary transition-colors">Reviews</a>
+      <a href="faq.html"      class="hover:text-primary transition-colors">FAQ</a>
+      <a href="contact.html"  class="hover:text-primary transition-colors">Contact</a>
+    </nav>
+    <div class="flex items-center gap-3">
+      <a href="tel:0449659465" class="btn-primary hidden sm:inline-flex gap-2 px-4 py-2 text-sm">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.67A2 2 0 012 .18h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.09-1.09a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 14.92z"/></svg>
+        0449 659 465
+      </a>
+      <button id="menu-btn" aria-label="Toggle menu" aria-expanded="false" class="md:hidden p-2 rounded-lg hover:bg-grey-light transition-colors">
+        <svg id="ico-open"  class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        <svg id="ico-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M6 18L18 6M6 6l12 12"/></svg>
+      </button>
+    </div>
+  </div>
+  <div id="mobile-menu" class="md:hidden bg-white border-t border-gray-100 px-4">
+    <nav class="flex flex-col py-3 gap-0.5 text-[15px] font-medium">
+      <a href="index.html"    class="py-2.5 hover:text-primary transition-colors">Home</a>
+      <a href="services.html" class="py-2.5 hover:text-primary transition-colors">Services</a>
+      <a href="pricing.html"  class="py-2.5 font-semibold" style="color:#2E7D32">Pricing</a>
+      <a href="reviews.html"  class="py-2.5 hover:text-primary transition-colors">Reviews</a>
+      <a href="faq.html"      class="py-2.5 hover:text-primary transition-colors">FAQ</a>
+      <a href="contact.html"  class="py-2.5 hover:text-primary transition-colors">Contact</a>
+      <a href="tel:0449659465" class="btn-primary w-full text-center py-3 mt-2">Call 0449 659 465</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ══ HERO ══ -->
+<section class="relative py-20 px-4 sm:px-6 overflow-hidden" style="background:#1B5E20">
+  <div class="absolute inset-0 pointer-events-none" style="background:radial-gradient(ellipse at 70% 50%,rgba(46,125,50,0.5),transparent 60%),radial-gradient(ellipse at 15% 20%,rgba(201,162,39,0.12),transparent 50%)"></div>
+  <div class="relative max-w-3xl mx-auto text-center">
+    <p style="font-family:'Playfair Display',serif;font-style:italic;font-size:1.15rem;color:#C9A227;margin-bottom:8px">Transparent &amp; fair</p>
+    <h1 style="font-family:'Barlow Condensed',sans-serif;font-size:clamp(2.2rem,5vw,3.4rem);text-transform:uppercase;color:white;letter-spacing:.02em;margin-bottom:14px">Simple, Clear Pricing</h1>
+    <p style="color:rgba(255,255,255,0.8);font-size:15px;line-height:1.75;max-width:500px;margin:0 auto">No lock-in contracts. No hidden fees. Choose the plan that suits your needs — or call us for a custom quote.</p>
+  </div>
+  <div style="line-height:0;position:absolute;bottom:-1px;left:0;right:0">
+    <svg viewBox="0 0 1440 50" preserveAspectRatio="none" style="display:block;width:100%;height:50px"><path d="M0,25 C360,50 1080,0 1440,25 L1440,50 L0,50Z" fill="#F5F5F5"/></svg>
+  </div>
+</section>
+
+<!-- ══ PRICING TIERS ══ -->
+<section class="py-20 px-4 sm:px-6" style="background:#F5F5F5">
+  <div class="max-w-5xl mx-auto">
+
+    <div class="text-center mb-14">
+      <h2 style="font-family:'Barlow Condensed',sans-serif;font-size:clamp(1.8rem,3.5vw,2.4rem);text-transform:uppercase;letter-spacing:.02em;color:#212121">Choose Your Plan</h2>
+      <div style="width:56px;height:4px;background:#2E7D32;border-radius:2px;margin:12px auto 0"></div>
+      <p style="font-size:14px;color:#757575;margin-top:12px">All plans include a 100% satisfaction guarantee. Not happy? We re-clean for free.</p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-7 items-stretch">
+
+      <!-- Essential -->
+      <div class="plan-card bg-white rounded-2xl overflow-hidden border border-gray-100" style="box-shadow:0 4px 24px rgba(46,125,50,0.09)">
+        <div class="p-7 pb-0">
+          <p style="font-family:'Barlow Condensed',sans-serif;font-size:0.75rem;text-transform:uppercase;letter-spacing:.12em;color:#757575;margin-bottom:6px">Essential</p>
+          <h3 style="font-family:'Barlow Condensed',sans-serif;font-size:1.6rem;text-transform:uppercase;color:#212121;margin-bottom:4px">Basic Clean</h3>
+          <div class="flex items-end gap-1.5 mb-6">
+            <span style="font-family:'Barlow Condensed',sans-serif;font-size:2.8rem;font-weight:800;color:#2E7D32;line-height:1">From $89</span>
+          </div>
+          <p style="font-size:13px;color:#757575;line-height:1.6;margin-bottom:20px">Perfect for regular maintenance cleans. Keeps your space fresh and tidy between deeper cleans.</p>
+        </div>
+        <div class="px-7 pb-7">
+          <ul class="space-y-3 mb-8">
+            <li class="flex items-start gap-2.5 text-sm" style="color:#212121">
+              <svg class="w-4 h-4 mt-0.5 flex-shrink-0" fill="none" stroke="#2E7D32" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>
+              All surface wipe-down
+            </li>
+            <li class="flex items-start gap-2.5 text-sm" style="color:#212121">
+              <svg class="w-4 h-4 mt-0.5 flex-shrink-0" fill="none" stroke="#2E7D32" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>
+              Vacuuming &amp; mopping
+            </li>
+            <li class="flex items-start gap-2.5 text-sm" style="color:#212121">
+              <svg class="w-4 h-4 mt-0.5 flex-shrink-0" fill="none" stroke="#2E7D32" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>
+              Bathroom &amp; kitchen clean
+            </li>
+            <li class="flex items-start gap-2.5 text-sm" style="color:#212121">
+              <svg class="w-4 h-4 mt-0.5 flex-shrink-0" fill="none" stroke="#2E7D32" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>
+              Rubbish removal
+            </li>
+            <li class="flex items-start gap-2.5 text-sm" style="color:#757575">
+              <svg class="w-4 h-4 mt-0.5 flex-shrink-0" fill="none" stroke="#BDBDBD" stroke-width="2.5" viewBox="0 0 24 24"><path d="M6 18L18 6M6 6l12 12"/></svg>
+              Inside appliances
+            </li>
+            <li class="flex items-start gap-2.5 text-sm" style="color:#757575">
+              <svg class="w-4 h-4 mt-0.5 flex-shrink-0" fill="none" stroke="#BDBDBD" stroke-width="2.5" viewBox="0 0 24 24"><path d="M6 18L18 6M6 6l12 12"/></svg>
+              Window cleaning
+            </li>
+          </ul>
+          <a href="contact.html" class="btn-outline w-full py-3 text-sm">Get a Quote</a>
+        </div>
+      </div>
+
+      <!-- Standard — Featured -->
+      <div class="plan-card rounded-2xl overflow-hidden relative" style="background:#2E7D32;box-shadow:0 12px 48px rgba(46,125,50,0.32)">
+        <!-- Popular badge -->
+        <div class="absolute top-0 right-0 left-0 flex justify-center" style="transform:translateY(-50%)">
+          <span style="font-family:'Barlow Condensed',sans-serif;font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;background:#C9A227;color:#212121;border-radius:99px;padding:4px 16px">Most Popular</span>
+        </div>
+        <div class="p-7 pb-0 pt-9">
+          <p style="font-family:'Barlow Condensed',sans-serif;font-size:0.75rem;text-transform:uppercase;letter-spacing:.12em;color:rgba(255,255,255,0.65);margin-bottom:6px">Standard</p>
+          <h3 style="font-family:'Barlow Condensed',sans-serif;font-size:1.6rem;text-transform:uppercase;color:white;margin-bottom:4px">Deep Clean</h3>
+          <div class="flex items-end gap-1.5 mb-6">
+            <span style="font-family:'Barlow Condensed',sans-serif;font-size:2.8rem;font-weight:800;color:#C9A227;line-height:1">From $179</span>
+          </div>
+          <p style="font-size:13px;color:rgba(255,255,255,0.75);line-height:1.6;margin-bottom:20px">Our most popular option. A thorough clean that covers every corner — ideal for quarterly refresh or pre-event prep.</p>
+        </div>
+        <div class="px-7 pb-7">
+          <ul class="space-y-3 mb-8">
+            <li class="flex items-start gap-2.5 text-sm text-white">
+              <svg class="w-4 h-4 mt-0.5 flex-shrink-0" fill="none" stroke="#C9A227" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>
+              Everything in Basic Clean
+            </li>
+            <li class="flex items-start gap-2.5 text-sm text-white">
+              <svg class="w-4 h-4 mt-0.5 flex-shrink-0" fill="none" stroke="#C9A227" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>
+              Inside oven &amp; fridge
+            </li>
+            <li class="flex items-start gap-2.5 text-sm text-white">
+              <svg class="w-4 h-4 mt-0.5 flex-shrink-0" fill="none" stroke="#C9A227" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>
+              Tile &amp; grout scrubbing
+            </li>
+            <li class="flex items-start gap-2.5 text-sm text-white">
+              <svg class="w-4 h-4 mt-0.5 flex-shrink-0" fill="none" stroke="#C9A227" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>
+              Behind furniture cleaning
+            </li>
+            <li class="flex items-start gap-2.5 text-sm text-white">
+              <svg class="w-4 h-4 mt-0.5 flex-shrink-0" fill="none" stroke="#C9A227" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>
+              Internal window wipe
+            </li>
+            <li class="flex items-start gap-2.5 text-sm" style="color:rgba(255,255,255,0.5)">
+              <svg class="w-4 h-4 mt-0.5 flex-shrink-0" fill="none" stroke="rgba(255,255,255,0.3)" stroke-width="2.5" viewBox="0 0 24 24"><path d="M6 18L18 6M6 6l12 12"/></svg>
+              External window cleaning
+            </li>
+          </ul>
+          <a href="contact.html" class="btn-gold w-full py-3 text-sm">Get a Quote</a>
+        </div>
+      </div>
+
+      <!-- Premium -->
+      <div class="plan-card bg-white rounded-2xl overflow-hidden border border-gray-100" style="box-shadow:0 4px 24px rgba(46,125,50,0.09)">
+        <div class="p-7 pb-0">
+          <p style="font-family:'Barlow Condensed',sans-serif;font-size:0.75rem;text-transform:uppercase;letter-spacing:.12em;color:#757575;margin-bottom:6px">Premium</p>
+          <h3 style="font-family:'Barlow Condensed',sans-serif;font-size:1.6rem;text-transform:uppercase;color:#212121;margin-bottom:4px">Full Service</h3>
+          <div class="flex items-end gap-1.5 mb-6">
+            <span style="font-family:'Barlow Condensed',sans-serif;font-size:2.8rem;font-weight:800;color:#2E7D32;line-height:1">From $299</span>
+          </div>
+          <p style="font-size:13px;color:#757575;line-height:1.6;margin-bottom:20px">The complete package. End-of-lease, move-in/out, or the most thorough clean your space has ever had.</p>
+        </div>
+        <div class="px-7 pb-7">
+          <ul class="space-y-3 mb-8">
+            <li class="flex items-start gap-2.5 text-sm" style="color:#212121">
+              <svg class="w-4 h-4 mt-0.5 flex-shrink-0" fill="none" stroke="#2E7D32" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>
+              Everything in Deep Clean
+            </li>
+            <li class="flex items-start gap-2.5 text-sm" style="color:#212121">
+              <svg class="w-4 h-4 mt-0.5 flex-shrink-0" fill="none" stroke="#2E7D32" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>
+              External window cleaning
+            </li>
+            <li class="flex items-start gap-2.5 text-sm" style="color:#212121">
+              <svg class="w-4 h-4 mt-0.5 flex-shrink-0" fill="none" stroke="#2E7D32" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>
+              Carpet steam cleaning
+            </li>
+            <li class="flex items-start gap-2.5 text-sm" style="color:#212121">
+              <svg class="w-4 h-4 mt-0.5 flex-shrink-0" fill="none" stroke="#2E7D32" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>
+              Garage &amp; balcony clean
+            </li>
+            <li class="flex items-start gap-2.5 text-sm" style="color:#212121">
+              <svg class="w-4 h-4 mt-0.5 flex-shrink-0" fill="none" stroke="#2E7D32" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>
+              Bond-back guarantee
+            </li>
+            <li class="flex items-start gap-2.5 text-sm" style="color:#212121">
+              <svg class="w-4 h-4 mt-0.5 flex-shrink-0" fill="none" stroke="#2E7D32" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>
+              Priority booking &amp; support
+            </li>
+          </ul>
+          <a href="contact.html" class="btn-primary w-full py-3 text-sm">Get a Quote</a>
+        </div>
+      </div>
+
+    </div>
+
+    <p class="text-center mt-8" style="font-size:13px;color:#757575">* Prices are indicative. Final quote based on property size and specific requirements. GST inclusive.</p>
+  </div>
+</section>
+
+<!-- ══ ADD-ONS ══ -->
+<section class="bg-white py-16 px-4 sm:px-6">
+  <div class="max-w-5xl mx-auto">
+    <div class="text-center mb-12">
+      <p style="font-family:'Playfair Display',serif;font-style:italic;font-size:1.1rem;color:#2E7D32;margin-bottom:4px">Customise your clean</p>
+      <h2 style="font-family:'Barlow Condensed',sans-serif;font-size:clamp(1.6rem,3vw,2.2rem);text-transform:uppercase;letter-spacing:.02em;color:#212121">Optional Add-Ons</h2>
+      <div style="width:48px;height:4px;background:#2E7D32;border-radius:2px;margin:12px auto 0"></div>
+    </div>
+    <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4">
+      <div class="rounded-2xl p-5 border border-gray-100 text-center" style="box-shadow:0 4px 16px rgba(46,125,50,0.08)">
+        <svg class="w-7 h-7 mx-auto mb-3" fill="none" stroke="#2E7D32" stroke-width="1.8" viewBox="0 0 24 24"><path d="M3 3h18v4H3zM3 10h18v4H3zM3 17h18v4H3z"/></svg>
+        <p style="font-family:'Barlow Condensed',sans-serif;font-size:.9rem;text-transform:uppercase;letter-spacing:.05em;color:#212121">Carpet Steam Clean</p>
+        <p style="font-size:12px;color:#757575;margin-top:4px">From $65/room</p>
+      </div>
+      <div class="rounded-2xl p-5 border border-gray-100 text-center" style="box-shadow:0 4px 16px rgba(46,125,50,0.08)">
+        <svg class="w-7 h-7 mx-auto mb-3" fill="none" stroke="#2E7D32" stroke-width="1.8" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+        <p style="font-family:'Barlow Condensed',sans-serif;font-size:.9rem;text-transform:uppercase;letter-spacing:.05em;color:#212121">Window Cleaning</p>
+        <p style="font-size:12px;color:#757575;margin-top:4px">From $8/window</p>
+      </div>
+      <div class="rounded-2xl p-5 border border-gray-100 text-center" style="box-shadow:0 4px 16px rgba(46,125,50,0.08)">
+        <svg class="w-7 h-7 mx-auto mb-3" fill="none" stroke="#2E7D32" stroke-width="1.8" viewBox="0 0 24 24"><path d="M12 2a10 10 0 100 20A10 10 0 0012 2z"/><path d="M12 8v4l3 3"/></svg>
+        <p style="font-family:'Barlow Condensed',sans-serif;font-size:.9rem;text-transform:uppercase;letter-spacing:.05em;color:#212121">Same-Day Clean</p>
+        <p style="font-size:12px;color:#757575;margin-top:4px">+$30 surcharge</p>
+      </div>
+      <div class="rounded-2xl p-5 border border-gray-100 text-center" style="box-shadow:0 4px 16px rgba(46,125,50,0.08)">
+        <svg class="w-7 h-7 mx-auto mb-3" fill="none" stroke="#2E7D32" stroke-width="1.8" viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+        <p style="font-family:'Barlow Condensed',sans-serif;font-size:.9rem;text-transform:uppercase;letter-spacing:.05em;color:#212121">Eco Products</p>
+        <p style="font-size:12px;color:#757575;margin-top:4px">From $15 extra</p>
+      </div>
+      <div class="rounded-2xl p-5 border border-gray-100 text-center" style="box-shadow:0 4px 16px rgba(46,125,50,0.08)">
+        <svg class="w-7 h-7 mx-auto mb-3" fill="none" stroke="#2E7D32" stroke-width="1.8" viewBox="0 0 24 24"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 01-2-2v-5a2 2 0 012-2h16a2 2 0 012 2v5a2 2 0 01-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+        <p style="font-family:'Barlow Condensed',sans-serif;font-size:.9rem;text-transform:uppercase;letter-spacing:.05em;color:#212121">Laundry &amp; Ironing</p>
+        <p style="font-size:12px;color:#757575;margin-top:4px">From $40/load</p>
+      </div>
+      <div class="rounded-2xl p-5 border border-gray-100 text-center" style="box-shadow:0 4px 16px rgba(46,125,50,0.08)">
+        <svg class="w-7 h-7 mx-auto mb-3" fill="none" stroke="#2E7D32" stroke-width="1.8" viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><circle cx="12" cy="14" r="3"/></svg>
+        <p style="font-family:'Barlow Condensed',sans-serif;font-size:.9rem;text-transform:uppercase;letter-spacing:.05em;color:#212121">Move-In/Out</p>
+        <p style="font-size:12px;color:#757575;margin-top:4px">Custom quote</p>
+      </div>
+      <div class="rounded-2xl p-5 border border-gray-100 text-center" style="box-shadow:0 4px 16px rgba(46,125,50,0.08)">
+        <svg class="w-7 h-7 mx-auto mb-3" fill="none" stroke="#2E7D32" stroke-width="1.8" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+        <p style="font-family:'Barlow Condensed',sans-serif;font-size:.9rem;text-transform:uppercase;letter-spacing:.05em;color:#212121">After-Party Clean</p>
+        <p style="font-size:12px;color:#757575;margin-top:4px">From $120</p>
+      </div>
+      <div class="rounded-2xl p-5 border border-gray-100 text-center" style="box-shadow:0 4px 16px rgba(46,125,50,0.08)">
+        <svg class="w-7 h-7 mx-auto mb-3" fill="none" stroke="#2E7D32" stroke-width="1.8" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.07 4.93a10 10 0 010 14.14M4.93 4.93a10 10 0 000 14.14"/></svg>
+        <p style="font-family:'Barlow Condensed',sans-serif;font-size:.9rem;text-transform:uppercase;letter-spacing:.05em;color:#212121">Disinfecting</p>
+        <p style="font-size:12px;color:#757575;margin-top:4px">From $50 extra</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ GUARANTEE ══ -->
+<section class="py-16 px-4 sm:px-6" style="background:#F5F5F5">
+  <div class="max-w-4xl mx-auto">
+    <div class="rounded-3xl overflow-hidden grid grid-cols-1 md:grid-cols-2" style="box-shadow:0 12px 48px rgba(46,125,50,0.15)">
+      <!-- Left green panel -->
+      <div class="relative p-10 flex flex-col justify-center" style="background:#2E7D32">
+        <div class="absolute inset-0" style="background:radial-gradient(ellipse at 80% 20%,rgba(201,162,39,0.15),transparent 60%)"></div>
+        <div class="relative">
+          <div class="w-14 h-14 rounded-full flex items-center justify-center mb-5" style="background:rgba(255,255,255,0.15);border:2px solid #C9A227">
+            <svg class="w-7 h-7" fill="none" stroke="#C9A227" stroke-width="2" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <h2 style="font-family:'Barlow Condensed',sans-serif;font-size:clamp(1.8rem,3vw,2.4rem);text-transform:uppercase;color:white;letter-spacing:.02em;margin-bottom:12px">Our Satisfaction Guarantee</h2>
+          <p style="color:rgba(255,255,255,0.85);font-size:14px;line-height:1.75">We're not done until you're delighted. If any part of your clean doesn't meet your expectations, we'll return and re-clean the area within 24 hours — at absolutely no charge.</p>
+        </div>
+      </div>
+      <!-- Right panel -->
+      <div class="bg-white p-10 flex flex-col justify-center">
+        <ul class="space-y-5">
+          <li class="flex items-start gap-4">
+            <div class="w-10 h-10 rounded-full flex items-center justify-center flex-shrink-0" style="background:#F1F8E9;border:2px solid #2E7D32">
+              <svg class="w-5 h-5" fill="none" stroke="#2E7D32" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>
+            </div>
+            <div>
+              <p style="font-family:'Barlow Condensed',sans-serif;font-size:1rem;text-transform:uppercase;letter-spacing:.04em;color:#212121;margin-bottom:2px">Free re-clean within 24 hours</p>
+              <p style="font-size:13px;color:#757575;line-height:1.6">If you're not satisfied, we come back and make it right at no extra cost.</p>
+            </div>
+          </li>
+          <li class="flex items-start gap-4">
+            <div class="w-10 h-10 rounded-full flex items-center justify-center flex-shrink-0" style="background:#F1F8E9;border:2px solid #2E7D32">
+              <svg class="w-5 h-5" fill="none" stroke="#2E7D32" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>
+            </div>
+            <div>
+              <p style="font-family:'Barlow Condensed',sans-serif;font-size:1rem;text-transform:uppercase;letter-spacing:.04em;color:#212121;margin-bottom:2px">No lock-in contracts</p>
+              <p style="font-size:13px;color:#757575;line-height:1.6">Book one-off or recurring — cancel anytime, no questions asked.</p>
+            </div>
+          </li>
+          <li class="flex items-start gap-4">
+            <div class="w-10 h-10 rounded-full flex items-center justify-center flex-shrink-0" style="background:#F1F8E9;border:2px solid #2E7D32">
+              <svg class="w-5 h-5" fill="none" stroke="#2E7D32" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>
+            </div>
+            <div>
+              <p style="font-family:'Barlow Condensed',sans-serif;font-size:1rem;text-transform:uppercase;letter-spacing:.04em;color:#212121;margin-bottom:2px">Fully insured team</p>
+              <p style="font-size:13px;color:#757575;line-height:1.6">Every team member is insured and background-checked for your peace of mind.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CTA ══ -->
+<section class="relative py-20 px-4 sm:px-6 overflow-hidden" style="background:#2E7D32">
+  <div class="absolute inset-0 pointer-events-none" style="background:radial-gradient(ellipse at 20% 50%,rgba(27,94,32,0.6),transparent 55%),radial-gradient(ellipse at 80% 30%,rgba(201,162,39,0.15),transparent 50%)"></div>
+  <div class="relative max-w-3xl mx-auto text-center">
+    <p style="font-family:'Playfair Display',serif;font-style:italic;font-size:1.1rem;color:#C9A227;margin-bottom:8px">Ready to book?</p>
+    <h2 style="font-family:'Barlow Condensed',sans-serif;font-size:clamp(1.8rem,4vw,2.8rem);text-transform:uppercase;color:white;letter-spacing:.02em;margin-bottom:14px">Get Your Free Quote Today</h2>
+    <p style="color:rgba(255,255,255,0.8);font-size:15px;line-height:1.7;max-width:460px;margin:0 auto 28px">Call us or fill in our quick form — we'll get back to you within the hour.</p>
+    <div class="flex flex-wrap justify-center gap-4">
+      <a href="tel:0449659465" class="btn-gold gap-2 px-8 py-3.5 text-base">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.67A2 2 0 012 .18h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.09-1.09a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 14.92z"/></svg>
+        Call 0449 659 465
+      </a>
+      <a href="contact.html" class="btn-outline px-8 py-3.5 text-base" style="border-color:white;color:white">Book Online</a>
+    </div>
+  </div>
+</section>
+
+<!-- ══ FOOTER ══ -->
+<footer style="background:#1B5E20">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 py-16">
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10">
+      <div>
+        <a href="index.html" class="flex items-center gap-2 mb-4"><img src="brand_assets/logo.png" alt="Green Corp Solutions" class="h-12 w-auto rounded" /></a>
+        <p style="color:rgba(255,255,255,0.7);font-size:14px;line-height:1.75;max-width:220px">Professional cleaning services across Sydney. Commercial, residential and construction cleans done right.</p>
+      </div>
+      <div>
+        <h4 style="font-family:'Barlow Condensed',sans-serif;font-size:1rem;text-transform:uppercase;letter-spacing:.08em;color:white;margin-bottom:16px">Services</h4>
+        <ul class="space-y-2.5">
+          <li><a href="services.html" style="color:rgba(255,255,255,0.7);font-size:14px" class="hover:text-white transition-colors">Commercial Cleaning</a></li>
+          <li><a href="services.html" style="color:rgba(255,255,255,0.7);font-size:14px" class="hover:text-white transition-colors">Residential Cleaning</a></li>
+          <li><a href="services.html" style="color:rgba(255,255,255,0.7);font-size:14px" class="hover:text-white transition-colors">Construction Cleaning</a></li>
+          <li><a href="services.html" style="color:rgba(255,255,255,0.7);font-size:14px" class="hover:text-white transition-colors">Deep Cleaning</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 style="font-family:'Barlow Condensed',sans-serif;font-size:1rem;text-transform:uppercase;letter-spacing:.08em;color:white;margin-bottom:16px">Company</h4>
+        <ul class="space-y-2.5">
+          <li><a href="index.html"   style="color:rgba(255,255,255,0.7);font-size:14px" class="hover:text-white transition-colors">Home</a></li>
+          <li><a href="pricing.html" style="color:rgba(255,255,255,0.7);font-size:14px" class="hover:text-white transition-colors">Pricing</a></li>
+          <li><a href="reviews.html" style="color:rgba(255,255,255,0.7);font-size:14px" class="hover:text-white transition-colors">Reviews</a></li>
+          <li><a href="faq.html"     style="color:rgba(255,255,255,0.7);font-size:14px" class="hover:text-white transition-colors">FAQ</a></li>
+          <li><a href="contact.html" style="color:rgba(255,255,255,0.7);font-size:14px" class="hover:text-white transition-colors">Contact Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 style="font-family:'Barlow Condensed',sans-serif;font-size:1rem;text-transform:uppercase;letter-spacing:.08em;color:white;margin-bottom:16px">Contact</h4>
+        <ul class="space-y-3">
+          <li class="flex items-start gap-2.5"><svg class="w-4 h-4 mt-0.5 flex-shrink-0" fill="none" stroke="#C9A227" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.67A2 2 0 012 .18h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.09-1.09a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 14.92z"/></svg><a href="tel:0449659465" style="color:rgba(255,255,255,0.85);font-size:14px" class="hover:text-white transition-colors">0449 659 465</a></li>
+          <li class="flex items-start gap-2.5"><svg class="w-4 h-4 mt-0.5 flex-shrink-0" fill="none" stroke="#C9A227" stroke-width="2" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg><a href="mailto:jadenyi2005@gmail.com" style="color:rgba(255,255,255,0.85);font-size:14px" class="hover:text-white transition-colors">jadenyi2005@gmail.com</a></li>
+          <li class="flex items-start gap-2.5"><svg class="w-4 h-4 mt-0.5 flex-shrink-0" fill="none" stroke="#C9A227" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg><span style="color:rgba(255,255,255,0.85);font-size:14px">Sydney, NSW, Australia</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="mt-12 pt-8 border-t flex flex-col sm:flex-row items-center justify-between gap-4" style="border-color:rgba(255,255,255,0.15)">
+      <p style="color:rgba(255,255,255,0.5);font-size:13px">© 2026 Green Corp Solutions. All rights reserved.</p>
+      <p style="color:rgba(255,255,255,0.5);font-size:13px">Professional Cleaning Services · Sydney, NSW</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const btn = document.getElementById('menu-btn');
+  const menu = document.getElementById('mobile-menu');
+  const icoOpen = document.getElementById('ico-open');
+  const icoClose = document.getElementById('ico-close');
+  btn.addEventListener('click', () => {
+    const isOpen = menu.classList.toggle('open');
+    btn.setAttribute('aria-expanded', isOpen);
+    icoOpen.classList.toggle('hidden', isOpen);
+    icoClose.classList.toggle('hidden', !isOpen);
+  });
+</script>
+</body>
+</html>
